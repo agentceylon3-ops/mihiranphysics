@@ -13,7 +13,7 @@
   <style>
     * {
   margin: 0;
-  padding: 0;
+  padding: 0;    
   box-sizing: border-box;
   font-family: 'Noto Sans Sinhala', 'Poppins', sans-serif;  
 }
@@ -4227,6 +4227,125 @@ html {
   box-shadow: 0 10px 24px rgba(255, 107, 0, 0.32);
 }
 
+/*student poto*/
+.sa-stu-section {
+  background-color: #ffffff;
+  color: #111111;
+  padding: 72px 20px;
+  font-family: 'Poppins', 'Noto Sans Sinhala', sans-serif;
+  border-top: 1px solid rgba(255, 107, 0, 0.22);
+}
+
+.sa-stu-container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.sa-stu-tag {
+  display: inline-block;
+  color: #ff6b00;
+  background: rgba(255, 107, 0, 0.1);
+  border: 1px solid rgba(255, 107, 0, 0.32);
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.sa-stu-heading {
+  margin: 0 0 8px 0;
+  font-size: clamp(1.65rem, 4.5vw, 2.3rem);
+  font-weight: 800;
+  color: #111111;
+}
+
+.sa-stu-heading span {
+  color: #ff6b00;
+}
+
+.sa-stu-subtext {
+  margin: 0 0 26px 0;
+  color: #222222;
+  font-size: 0.96rem;
+  line-height: 1.6;
+}
+
+.sa-stu-track {
+  display: flex;
+  gap: 18px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 6px 4px 16px 4px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.sa-stu-track::-webkit-scrollbar {
+  height: 8px;
+}
+
+.sa-stu-track::-webkit-scrollbar-thumb {
+  background: #ff6b00;
+  border-radius: 999px;
+}
+
+.sa-stu-track::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 999px;
+}
+
+.sa-stu-card {
+  flex: 0 0 270px;
+  scroll-snap-align: start;
+  background: #ffffff;
+  border: 1px solid rgba(17, 17, 17, 0.14);
+  border-top: 4px solid #ff6b00;
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-sizing: border-box;
+}
+
+.sa-stu-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 6px;
+}
+
+.sa-stu-name {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: #111111;
+}
+
+.sa-stu-result {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #ff6b00;
+}
+
+.sa-stu-uni {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #111111;
+}
+
+@media (min-width: 768px) {
+  .sa-stu-card {
+    flex: 0 0 300px;
+  }
+}
+
 
   </style>
 </head>
@@ -4685,43 +4804,63 @@ html {
 
 
 
-<section class="sc-section ">
-    <div class="sc-header">
-        <span class="sc-badge">FB post</span>
-        <!-- <h2 class="sc-title">අපෙන් ඉගෙන ගත්ත ළමයින්ගේ අදහස්</h2> -->
-        <div class="sc-divider"></div>
-    </div> 
+<section id="sa-students" class="sa-stu-section">
+  <div class="sa-stu-container scroll-anim fade-up">
+    <span class="sa-stu-tag" style="align-items: center; ">Success Stories</span>
+    <h3 class="sa-stu-heading"style="text-align: center;">අපේ ළමයිගේ <span>සාර්ථකත්වය</span></h3>
+    
 
-    <div class="sc-slider-wrapper">
-        <button type="button" class="sc-nav-btn sc-prev-btn" onclick="scScrollSlider(-1)" aria-label="Previous">❮</button>
+    <div class="sa-stu-track" role="region" aria-label="Vidyarthiyara patrika">
+      <article class="sa-stu-card">
+        <img src="s1.jpg" alt="Kavindu Perera" class="sa-stu-img" />
+        <h3 class="sa-stu-name"></h3>
+        <p class="sa-stu-result">Result: A A B</p>
+        <p class="sa-stu-uni">Mechanical Engineering</p>
+      </article>
 
-        <div class="sc-comments-container" id="sc-slider">
-            <!-- ඔයාට ඕන තරම් Photos මෙතනට දාන්න -->
-            <div class="sc-comment-card">
-                <img src="r1.jpg" alt="Student Comment">
-            </div>
+      <article class="sa-stu-card">
+        <img src="s2.jpg" alt="Tharushi Silva" class="sa-stu-img" />
+        <h3 class="sa-stu-name">Sampath Nisitha</h3>
+        <p class="sa-stu-result">Result: A A A</p>
+        <p class="sa-stu-uni">University of Colombo <br> (Island 8 )</p>
+      </article>
 
-            <div class="sc-comment-card">
-                <img src="r2.jpg" alt="Student Comment">
-            </div> 
+      <article class="sa-stu-card">
+        <img src="s3.jpg" alt="Dilshan Fernando" class="sa-stu-img" />
+        <h3 class="sa-stu-name"></h3>
+        <p class="sa-stu-result">Result: A A A</p>
+        <p class="sa-stu-uni">Peradeniya Medicine</p>
+      </article>
 
-            <div class="sc-comment-card">
-                <img src="r3.jpg" alt="Student Comment">
-            </div>
+      <article class="sa-stu-card">
+        <img src="s4.jpg" alt="Nethmi Jayawardena" class="sa-stu-img" />
+        <h3 class="sa-stu-name"></h3>
+        <p class="sa-stu-result">Result: A B C</p>
+        <p class="sa-stu-uni">University of Sri Jayawardanapura</p>
+      </article>
 
-            <div class="sc-comment-card">
-                <img src="r4.jpg" alt="Student Comment">
-            </div>
+      <article class="sa-stu-card">
+        <img src="s5.jpg" alt="Nethmi Jayawardena" class="sa-stu-img" />
+        <h3 class="sa-stu-name"></h3>
+        <p class="sa-stu-result">Marine Engineering</p>
+        <p class="sa-stu-uni">University of Moratuwa</p>
+      </article>
 
-           
+      <article class="sa-stu-card">
+        <img src="s6.jpg" alt="Nethmi Jayawardena" class="sa-stu-img" />
+        <h3 class="sa-stu-name"></h3>
+        <p class="sa-stu-result">Science & Technology</p>
+        <p class="sa-stu-uni">University of Uwa Wellassa</p>
+      </article>
 
-          
-        </div>
-
-        <button type="button" class="sc-nav-btn sc-next-btn" onclick="scScrollSlider(1)" aria-label="Next">❯</button>
+      <article class="sa-stu-card">
+        <img src="s7.jpg" alt="Nethmi Jayawardena" class="sa-stu-img" />
+        <h3 class="sa-stu-name"></h3>
+        <p class="sa-stu-result">Result: A A A</p>
+        <p class="sa-stu-uni">University of Rajarata Medicine</p>
+      </article>
     </div>
-
-    <div class="sc-counter" id="sc-photo-counter">1 / 20</div>
+  </div>
 </section>
 
 
